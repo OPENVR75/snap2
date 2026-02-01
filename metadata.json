@@ -1,0 +1,8 @@
+
+{
+  "name": "BillSnap",
+  "description": "A simple, modern, mobile-first web application for sharing expenses. Scan a receipt with AI, share a link with friends, and let everyone claim their items to easily calculate who owes what.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
